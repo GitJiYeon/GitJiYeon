@@ -44,4 +44,4 @@
 
 
 <br/>
-Contact me : <a href="mailto:s2436@e-mirim.hs.kr">s2436@e-mirim.hs.kr</a>
+Contact me : <a href="mailto:gitjiyeon@gmail.com">gitjiyeon@gmail.com</a>
